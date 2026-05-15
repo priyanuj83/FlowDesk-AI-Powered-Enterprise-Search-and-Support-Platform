@@ -1,0 +1,5 @@
+{
+  "subject": "CRITICAL: FlowDesk completely down for our organization",
+  "body": "FlowDesk is completely down for our entire organization as of 2:15 PM EST. We have 200+ users across 5 offices who cannot access the platform.\n\nSymptoms:\n- Web app shows \"503 Service Unavailable\" error\n- Mobile app shows \"Cannot connect to server\"\n- API calls from our internal tools are returning 503 errors\n- FlowDesk status page still shows \"All Systems Operational\" which seems incorrect\n\nThis is severely impacting our business operations:\n- 3 client projects with deadlines today cannot be tracked\n- Our customer support team uses FlowDesk for ticket management and is now working blind\n- Engineering sprint review meeting in 2 hours relies on FlowDesk dashboards\n\nWe are an Enterprise plan customer paying $15,000/year and this level of downtime is unacceptable. Our SLA guarantees 99.9% uptime.\n\nPlease escalate this immediately to your engineering team and provide an ETA for resolution.\n\nRobert Kim\nVP of Operations, GlobalTech Solutions\nAccount ID: ENT-0042\nContract #: GTS-2024-001",
+  "customer_id": "cust-0042"
+}

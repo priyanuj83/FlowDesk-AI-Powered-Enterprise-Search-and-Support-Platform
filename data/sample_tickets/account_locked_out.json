@@ -1,0 +1,5 @@
+{
+  "subject": "Account locked - entire team cannot access FlowDesk",
+  "body": "URGENT - Our entire team of 15 people has been locked out of FlowDesk since this morning. When we try to log in, we get the error message \"Account suspended - contact administrator.\"\n\nWe haven't made any changes to our subscription or settings. Our admin (james.wilson@acmecorp.com) also cannot log in.\n\nThis is blocking all of our project work and we have client deliverables due today. We need this resolved immediately.\n\nAccount email: admin@acmecorp.com\nWorkspace: AcmeCorp Production\nNumber of affected users: 15\n\nPlease help ASAP.\n\nMark Davies\nProject Lead, AcmeCorp",
+  "customer_id": "cust-7392"
+}

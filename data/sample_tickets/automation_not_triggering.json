@@ -1,0 +1,5 @@
+{
+  "subject": "Workflow automation rule stopped triggering after workspace migration",
+  "body": "We recently migrated our projects from the old \"Engineering-v1\" workspace to a new \"Engineering-v2\" workspace. Since the migration, several of our workflow automation rules have stopped triggering.\n\nSpecifically:\n- Rule \"Auto-assign QA tasks\": When a task moves to \"Testing\" column, it should auto-assign to our QA lead. This no longer fires.\n- Rule \"Deadline reminder\": Tasks approaching their due date within 48 hours should trigger an email notification. These emails have stopped.\n- Rule \"Sprint completion\": When all tasks in a sprint are marked \"Done\", a summary should be posted. Not happening.\n\nAll three rules show as \"Active\" in the automation settings. The rule configurations look correct and reference the correct columns and users in the new workspace.\n\nWe have 12 automation rules total, and 3 of them are broken. The other 9 seem to work fine.\n\nOld workspace: Engineering-v1 (still exists, read-only)\nNew workspace: Engineering-v2\nBroken rules: AUTO-101, AUTO-107, AUTO-112",
+  "customer_id": "cust-2156"
+}

@@ -1,0 +1,5 @@
+{
+  "subject": "How do I set up automatic task assignment based on labels?",
+  "body": "Hi there,\n\nI'm relatively new to FlowDesk and I'm trying to figure out how to set up workflow automation. Specifically, I want to:\n\n1. Automatically assign tasks to specific team members based on the label/tag applied to the task. For example, any task tagged \"design\" should auto-assign to our designer Maria, and tasks tagged \"backend\" should go to our developer Alex.\n\n2. Also, when a task is moved to the \"Review\" column, I'd like an automatic notification to go to the project lead.\n\nI've looked through the docs but I'm not sure if this is done through \"Workflow Rules\" or \"Automation Templates\" - the naming is a bit confusing.\n\nCould you point me in the right direction? A step-by-step guide would be really helpful.\n\nThanks!\nJennifer Liu\nProduct Manager, CreativeFlow Studio",
+  "customer_id": "cust-9041"
+}

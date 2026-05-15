@@ -1,0 +1,5 @@
+{
+  "subject": "Slack integration stopped syncing notifications since yesterday",
+  "body": "We integrated Slack with FlowDesk about 3 months ago and it's been working great until yesterday. Since then, no FlowDesk notifications are appearing in our #flowdesk-updates Slack channel.\n\nWhat we've observed:\n- Task assignments are not posting to Slack\n- Comment notifications are not appearing\n- Status change updates are missing\n- The integration still shows as \"Connected\" in FlowDesk settings\n\nWe haven't changed any Slack permissions or FlowDesk integration settings. Our Slack workspace hasn't had any admin changes either.\n\nI checked the webhook URL in FlowDesk integration settings and it still points to our Slack workspace. I also tried disconnecting and reconnecting the integration but the issue persists.\n\nThis is affecting our team's workflow since we rely on Slack notifications to stay updated on task changes.\n\nSlack workspace: techstartup.slack.com\nFlowDesk workspace: TechStartup Production\nIntegration connected by: admin@techstartup.com",
+  "customer_id": "cust-3287"
+}

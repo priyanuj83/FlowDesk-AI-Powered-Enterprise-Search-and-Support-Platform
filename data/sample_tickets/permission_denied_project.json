@@ -1,0 +1,5 @@
+{
+  "subject": "Team member cannot view Q2 Planning project despite being added",
+  "body": "Hello,\n\nOne of our team members, Lisa Park (lisa.park@brightwave.io), was added to the \"Q2 Planning\" project two days ago with the \"Member\" role, but she still cannot see the project in her dashboard. She gets an \"Access Denied\" error when trying to navigate to it directly via the shared link.\n\nI've verified in the project settings that she appears in the member list with the correct role. Other team members added at the same time can access the project without issues.\n\nWe've tried:\n- Having Lisa log out and log back in\n- Removing and re-adding her to the project\n- Clearing browser cache\n\nNothing has worked. Her user ID in FlowDesk is USER-8834.\n\nCould you look into this? It's not super urgent but she needs access by Friday for the planning session.\n\nBest,\nTom Reynolds\nTeam Lead, BrightWave",
+  "customer_id": "cust-5510"
+}

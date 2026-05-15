@@ -1,0 +1,52 @@
+# Documents to generate (template + output_path relative to data/knowledge_base/)
+documents:
+  - template: product_feature_snippet.md.j2
+    output_path: generated_product_docs/release_notes_v1_3_notifications.md
+    vars:
+      version: "1.3"
+      feature_name: "Notification batching"
+      summary: "Reduces Slack noise by grouping similar ticket updates into digest posts."
+      bullets:
+        - "Workspace setting to choose digest frequency (hourly or daily)."
+        - "Per-channel overrides for high-priority projects."
+  - template: product_feature_snippet.md.j2
+    output_path: generated_product_docs/release_notes_v1_4_search.md
+    vars:
+      version: "1.4"
+      feature_name: "Cross-project search"
+      summary: "Search tickets and tasks across all projects you can access from one bar."
+      bullets:
+        - "Keyboard shortcut / to focus search."
+        - "Recent queries saved locally in the browser."
+  - template: faq_troubleshooting.md.j2
+    output_path: generated_faqs/faq_email_notifications_delay.md
+    vars:
+      title: "Why are my email notifications delayed?"
+      tags: ["email", "notifications", "delivery"]
+      answer: "FlowDesk sends transactional email through our provider. Most messages arrive within two minutes. Large attachments or your organization's email filtering may add delay. Check spam folders and allowlist the FlowDesk sending domain."
+  - template: faq_troubleshooting.md.j2
+    output_path: generated_faqs/faq_mobile_app_offline.md
+    vars:
+      title: "Does FlowDesk work offline?"
+      tags: ["mobile", "offline"]
+      answer: "The mobile app caches recently viewed items for short periods without connectivity. Edits queue and sync when you are back online. Full offline editing is not supported."
+  - template: faq_troubleshooting.md.j2
+    output_path: generated_faqs/faq_api_key_rotation.md
+    vars:
+      title: "How do I rotate my API key?"
+      tags: ["api", "security"]
+      answer: "Admins can create a new key under Workspace Settings > Developers > API keys, update integrations to use it, then revoke the old key. Overlap keys briefly to avoid downtime."
+  - template: operational_note.md.j2
+    output_path: generated_operational/escalation_summary_billing_sync_2025.md
+    vars:
+      customer: "Northwind Traders"
+      topic: "Billing portal showed stale seat count after mid-cycle purchase"
+      resolution: "Forced seat recount job; confirmed AR matched contract. Customer satisfied."
+      ticket_ref: "FD-8821"
+  - template: operational_note.md.j2
+    output_path: generated_operational/implementation_note_okta_claims.md
+    vars:
+      customer: "Contoso Labs"
+      topic: "Okta SAML custom attribute for department"
+      resolution: "Mapped department claim to FlowDesk custom field dept_code for routing automation AR-CONT-02."
+      ticket_ref: "FD-9012"

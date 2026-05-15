@@ -1,0 +1,5 @@
+{
+  "subject": "FlowDesk mobile app crashes when opening task details",
+  "body": "The FlowDesk mobile app (iOS, version 3.2.1) crashes every time I try to open task details in the \"Website Redesign\" project. It started happening after the latest app update two days ago.\n\nSteps to reproduce:\n1. Open FlowDesk app on iPhone\n2. Navigate to \"Website Redesign\" project\n3. Tap on any task to view details\n4. App immediately crashes and returns to home screen\n\nThis happens consistently on my iPhone 14 Pro running iOS 17.4. I've tried force-closing the app and restarting my phone but the issue persists.\n\nThe web version works fine - the issue is only on mobile. Other projects seem to work okay on mobile, it's specifically this project that causes the crash.\n\nThe project has about 200 tasks and 50 attachments if that helps.\n\nDevice: iPhone 14 Pro\niOS: 17.4\nApp version: 3.2.1",
+  "customer_id": "cust-6103"
+}

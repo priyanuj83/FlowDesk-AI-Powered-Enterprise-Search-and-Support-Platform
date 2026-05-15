@@ -1,0 +1,13 @@
+# Relative folder name under knowledge_base/ -> DocType value (snake_case)
+# Used by bulk_ingest_knowledge_base.py
+product_docs: product_doc
+customer_help: product_doc
+billing_policies: billing_policy
+troubleshooting: troubleshooting
+api_docs: api_doc
+support_playbooks: support_playbook
+internal_ops: support_playbook
+operational_notes: support_playbook
+generated_product_docs: product_doc
+generated_faqs: troubleshooting
+generated_operational: support_playbook
